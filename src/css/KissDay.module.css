@@ -1,0 +1,79 @@
+/* ===== FULL SCREEN CENTER WRAPPER ===== */
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  background: linear-gradient(135deg, #ff9a9e, #fecfef);
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ===== CARD ===== */
+
+.card {
+  background: #fff0f5;
+  padding: 45px 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+
+  /* Fade-in Animation */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1.5s ease forwards;
+}
+
+/* ===== TITLE ===== */
+
+.card h1 {
+  font-size: 2.5rem;
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+/* ===== QUOTES ===== */
+
+.card p {
+  font-size: 1.1rem;
+  color: #555;
+  font-style: italic;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+/* ===== BOTTOM TEXT ===== */
+
+.hearts {
+  margin-top: 20px;
+  font-size: 1.6rem;
+  color: #ff1493;
+  font-weight: bold;
+}
+
+/* ===== FADE IN KEYFRAME ===== */
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== SCREEN READER ONLY ===== */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
